@@ -5,7 +5,7 @@
 1. [[Roadmap]]
 
 ## Library guts explained
-1. Credentials
+1. [[Credentials]]
 1. Serializer
 1. SatSearchService
 

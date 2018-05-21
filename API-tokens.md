@@ -12,4 +12,8 @@ An **Application Token** is a token that is specific to an application that conn
 
 ## API Token
 
-The end users of your integration will require their own personal token to make use of the satsearch service. In order to do so they need to first [register](https://satsearch.co/register) with satsearch.co. Once this is done they can request a token for your integration by navigation to the [integrations](https://satsearch.co/integrations) page. 
+The end users of your integration will require their own personal token to make use of the satsearch service. In order to do so they need to first [register](https://satsearch.co/register) with satsearch.co. Once this is done they can request an **API Token** for your integration by navigation to the [integrations](https://satsearch.co/integrations) page. 
+
+## HTTP Headers
+
+Both tokens are sent to the API using headers. The **Application Token** is sent using the **X-APP-ID** HTTP header. The **API Token** is sent in the authentication HTTP header as a *Bearer* token. The [[HttpClientService]] sets these HTTP headers.
