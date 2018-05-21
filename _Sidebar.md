@@ -1,7 +1,7 @@
 ## satsearch-SDK
 1. [[Home]]
 1. [[Documentation]] Overview
-1. Getting your API tokens
+1. Getting your [[API tokens]]
 1. [[Roadmap]]
 
 ## Library guts explained
