@@ -8,7 +8,5 @@
 1. [[Credentials]]
 1. [[HttpClientService]]
 1. [[Serializer|SatSearchSerializer]]
-1. SatSearchService
+1. [[SatSearchService]]
 1. [[Dependency Injection|Dependency-Injection]]
-
-## Examples

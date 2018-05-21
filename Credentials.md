@@ -2,7 +2,7 @@ The [Credentials](https://github.com/RHEAGROUP/satsearch-sdk/blob/master/satsear
 
 ```C#
 var uri = new Uri("https://api.satsearch.co");
-var credentials = new Credentials("API-Token", "your-Application-Token", uri)
+var credentials = new Credentials("API-Token", "your-Application-Token", uri);
 
 var result = satsearchService.Search(credentials, new CancellationToken(), null);
 ```
